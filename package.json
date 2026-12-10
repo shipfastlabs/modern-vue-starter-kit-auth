@@ -24,7 +24,7 @@
     "playwright": "^1.62.1",
     "typescript": "^5.2.2",
     "vite": "^8.0.0",
-    "vue-tsc": "^2.2.4"
+    "vue-tsc": "^3.4.1"
   },
   "dependencies": {
     "@inertiajs/vite": "^3.0.0",
