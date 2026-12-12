@@ -20,12 +20,9 @@
   },
   "require-dev": {
     "barryvdh/laravel-ide-helper": "^3.7",
-    "driftingly/rector-laravel": "^2.5",
     "fakerphp/faker": "^1.24",
-    "larastan/larastan": "^3.9",
     "laravel/pail": "^1.2.5",
     "laravel/pao": "^1.0.6",
-    "laravel/pint": "^1.27",
     "laravel/sail": "^1.53",
     "mockery/mockery": "^1.6",
     "nunomaduro/collision": "^8.9.3",
@@ -33,9 +30,8 @@
     "pestphp/pest-plugin-agent": "^5.0",
     "pestphp/pest-plugin-browser": "^5.0",
     "pestphp/pest-plugin-laravel": "^5.0",
-    "pestphp/pest-plugin-rector": "^5.0",
     "pestphp/pest-plugin-type-coverage": "^5.0",
-    "rector/rector": "^2.6"
+    "shipfastlabs/pun": "^0.4.10"
   },
   "autoload": {
     "psr-4": {
@@ -62,13 +58,8 @@
       "Composer\\Config::disableProcessTimeout",
       "@php artisan dev"
     ],
-    "lint": [
-      "./vendor/bin/rector",
-      "./vendor/bin/pint --parallel"
-    ],
-    "lint:check": [
-      "pint --parallel --test"
-    ],
+    "lint": "pun check --fix",
+    "lint:check": "pun format --test",
     "ci:check": [
       "Composer\\Config::disableProcessTimeout",
       "npm run lint:check",
@@ -76,14 +67,10 @@
       "npm run types:check",
       "@test"
     ],
-    "types:check": [
-      "phpstan analyse"
-    ],
     "test": [
       "@test:type-coverage",
       "@test:unit",
-      "@test:lint",
-      "@test:types"
+      "@test:lint"
     ],
     "post-autoload-dump": [
       "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
@@ -103,11 +90,7 @@
     "pre-package-uninstall": [
       "Illuminate\\Foundation\\ComposerScripts::prePackageUninstall"
     ],
-    "test:lint": [
-      "./vendor/bin/pint --parallel --test",
-      "./vendor/bin/rector --dry-run"
-    ],
-    "test:types": "./vendor/bin/phpstan analyse --memory-limit=-1",
+    "test:lint": "pun check",
     "test:type-coverage": "php -d memory_limit=-1 vendor/bin/pest --type-coverage",
     "test:unit": "pest"
   },

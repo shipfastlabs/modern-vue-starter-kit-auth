@@ -1,0 +1,153 @@
+# Written by `pun migrate` from pint.json.
+[extensions]
+laravel = "on"
+pest = "on"
+phpunit = "on"
+carbon = "on"
+mockery = "on"
+type-coverage = "off"
+
+[format]
+preset = "laravel"
+
+[format.rules]
+"imports/fully-qualified-strict-types" = true
+"classes/modifier-keywords" = true
+"functions/backtick-to-shell-exec" = true
+"imports/global-namespace" = { import-classes = true, import-constants = true, import-functions = true }
+"operators/new-parentheses" = false
+
+[lint]
+sets = ["pest/coding-style", "rector-laravel/laravel-arrayaccess-to-method-call", "rector-laravel/laravel-array-str-functions-to-static-call", "rector-laravel/laravel-code-quality", "rector-laravel/laravel-collection", "rector-laravel/laravel-container-string-to-fully-qualified-name", "rector-laravel/laravel-eloquent-magic-method-to-query-builder", "rector-laravel/laravel-facade-aliases-to-full-names", "rector-laravel/laravel-factories", "rector-laravel/laravel-if-helpers", "rector-laravel/laravel-legacy-factories-to-classes", "rector/dead-code", "rector/code-quality", "rector/coding-style", "rector/type-declaration", "rector/privatization", "rector/php-polyfills", "rector-laravel/faker-10", "rector/php-sets"]
+exclude = ["_ide_helper.php", "bootstrap/providers.php", "rector.php"]
+
+[lint.rules]
+"refactor/rename-phpdoc-tag" = "error"
+"functions/no-unused-closure-use" = "error"
+"style/no-alias-function" = "error"
+"statements/no-empty" = "error"
+"phpdoc/no-superfluous-tags" = { allow-mixed = true, allow-unused-params = true }
+"functions/no-unreachable-default-argument-value" = "error"
+"imports/no-unused" = "error"
+"control-flow/no-useless-return" = "error"
+"style/require-ordered-traits" = "error"
+"phpunit/require-method-casing" = { case = "snake-case" }
+"phpunit/require-protected-setup" = "error"
+"phpdoc/no-access" = "error"
+"phpdoc/no-package" = "error"
+"phpdoc/no-useless-inheritdoc" = "error"
+"style/prefer-self-reference" = "error"
+"classes/prefer-self-in-final" = "error"
+"style/no-array-push" = "error"
+"style/prefer-date-time-immutable" = "error"
+"statements/require-strict-types" = "error"
+"style/require-final-class" = "error"
+"style/require-final-internal-class" = "error"
+"style/require-final-public-method" = "error"
+"strings/prefer-mb-functions" = "error"
+"style/prefer-cast-over-intval" = "error"
+"control-flow/no-superfluous-elseif" = "error"
+"control-flow/no-useless-else" = "error"
+"classes/require-member-order" = { order = ["use_trait", "case", "constant", "constant_public", "constant_protected", "constant_private", "property_public", "property_protected", "property_private", "construct", "destruct", "magic", "phpunit", "method_abstract", "method_public_static", "method_public", "method_protected_static", "method_protected", "method_private_static", "method_private"], sort-algorithm = "none" }
+"classes/no-protected-in-final" = "error"
+"types/no-loose-comparison" = "error"
+"laravel/prefer-class-container-key" = { items = [{ old-service = "events", new-service = { class = { name = 'Illuminate\Contracts\Events\Dispatcher', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "config", new-service = { class = { name = 'Illuminate\Contracts\Config\Repository', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "log", new-service = { class = { name = 'Psr\Log\LoggerInterface', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "router", new-service = { class = { name = 'Illuminate\Routing\Router', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "url", new-service = { class = { name = 'Illuminate\Contracts\Routing\UrlGenerator', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "redirect", new-service = { class = { name = 'Illuminate\Routing\Redirector', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "auth", new-service = { class = { name = 'Illuminate\Contracts\Auth\Factory', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "cookie", new-service = { class = { name = 'Illuminate\Cookie\CookieJar', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "db.factory", new-service = { class = { name = 'Illuminate\Database\Connectors\ConnectionFactory', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "db", new-service = { class = { name = 'Illuminate\Database\ConnectionResolverInterface', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "db.connection", new-service = { class = { name = 'Illuminate\Database\ConnectionInterface', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "db.schema", new-service = { class = { name = 'Illuminate\Database\Schema\SQLiteBuilder', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "db.transactions", new-service = { class = { name = 'Illuminate\Database\DatabaseTransactionsManager', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "encrypter", new-service = { class = { name = 'Illuminate\Encryption\Encrypter', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "files", new-service = { class = { name = 'Illuminate\Filesystem\Filesystem', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "filesystem", new-service = { class = { name = 'Illuminate\Contracts\Filesystem\Factory', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "session", new-service = { class = { name = 'Illuminate\Session\SessionManager', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "session.store", new-service = { class = { name = 'Illuminate\Contracts\Session\Session', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "view", new-service = { class = { name = 'Illuminate\Contracts\View\Factory', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "blade.compiler", new-service = { class = { name = 'Illuminate\View\Compilers\CompilerInterface', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "view.engine.resolver", new-service = { class = { name = 'Illuminate\View\Engines\EngineResolver', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "cache", new-service = { class = { name = 'Illuminate\Contracts\Cache\Factory', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "cache.store", new-service = { class = { name = 'Illuminate\Cache\Repository', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "memcached.connector", new-service = { class = { name = 'Illuminate\Cache\MemcachedConnector', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "queue", new-service = { class = { name = 'Illuminate\Queue\QueueManager', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "queue.connection", new-service = { class = { name = 'Illuminate\Contracts\Queue\Queue', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "queue.worker", new-service = { class = { name = 'Illuminate\Queue\Worker', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "composer", new-service = { class = { name = 'Illuminate\Support\Composer', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "hash", new-service = { class = { name = 'Illuminate\Hashing\HashManager', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "hash.driver", new-service = { class = { name = 'Illuminate\Contracts\Hashing\Hasher', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "mail.manager", new-service = { class = { name = 'Illuminate\Contracts\Mail\Factory', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "mailer", new-service = { class = { name = 'Illuminate\Mail\Mailer', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "auth.password", new-service = { class = { name = 'Illuminate\Contracts\Auth\PasswordBrokerFactory', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "auth.password.broker", new-service = { class = { name = 'Illuminate\Contracts\Auth\PasswordBroker', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "redis", new-service = { class = { name = 'Illuminate\Contracts\Redis\Factory', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "translator", new-service = { class = { name = 'Illuminate\Contracts\Translation\Translator', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "validation.presence", new-service = { class = { name = 'Illuminate\Validation\DatabasePresenceVerifier', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "validator", new-service = { class = { name = 'Illuminate\Contracts\Validation\Factory', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }, { old-service = "command.tinker", new-service = { class = { name = 'Laravel\Tinker\Console\TinkerCommand', attributes = [] }, name = { name = "class", attributes = [] }, attributes = [] } }] }
+"refactor/rename-class" = { App = 'Illuminate\Support\Facades\App', Arr = 'Illuminate\Support\Arr', Artisan = 'Illuminate\Support\Facades\Artisan', Auth = 'Illuminate\Support\Facades\Auth', Blade = 'Illuminate\Support\Facades\Blade', Broadcast = 'Illuminate\Support\Facades\Broadcast', Bus = 'Illuminate\Support\Facades\Bus', Cache = 'Illuminate\Support\Facades\Cache', Config = 'Illuminate\Support\Facades\Config', Context = 'Illuminate\Support\Facades\Context', Cookie = 'Illuminate\Support\Facades\Cookie', Crypt = 'Illuminate\Support\Facades\Crypt', Date = 'Illuminate\Support\Facades\Date', DB = 'Illuminate\Support\Facades\DB', Eloquent = 'Illuminate\Database\Eloquent\Model', Event = 'Illuminate\Support\Facades\Event', File = 'Illuminate\Support\Facades\File', Gate = 'Illuminate\Support\Facades\Gate', Hash = 'Illuminate\Support\Facades\Hash', Http = 'Illuminate\Support\Facades\Http', Js = 'Illuminate\Support\Js', Lang = 'Illuminate\Support\Facades\Lang', Log = 'Illuminate\Support\Facades\Log', Mail = 'Illuminate\Support\Facades\Mail', Notification = 'Illuminate\Support\Facades\Notification', Number = 'Illuminate\Support\Number', Password = 'Illuminate\Support\Facades\Password', Process = 'Illuminate\Support\Facades\Process', Queue = 'Illuminate\Support\Facades\Queue', RateLimiter = 'Illuminate\Support\Facades\RateLimiter', Redirect = 'Illuminate\Support\Facades\Redirect', Request = 'Illuminate\Support\Facades\Request', Response = 'Illuminate\Support\Facades\Response', Route = 'Illuminate\Support\Facades\Route', Schema = 'Illuminate\Support\Facades\Schema', Session = 'Illuminate\Support\Facades\Session', Storage = 'Illuminate\Support\Facades\Storage', Str = 'Illuminate\Support\Str', URL = 'Illuminate\Support\Facades\URL', Validator = 'Illuminate\Support\Facades\Validator', View = 'Illuminate\Support\Facades\View', Vite = 'Illuminate\Support\Facades\Vite', 'Illuminate\Foundation\Http\Middleware\VerifyCsrfToken' = 'Illuminate\Foundation\Http\Middleware\PreventRequestForgery', 'Illuminate\Foundation\Http\Middleware\ValidateCsrfToken' = 'Illuminate\Foundation\Http\Middleware\PreventRequestForgery' }
+"laravel/prefer-aliases-attribute" = "error"
+"laravel/prefer-command-hidden-attribute" = "error"
+"laravel/prefer-description-attribute" = "error"
+"laravel/prefer-help-attribute" = "error"
+"laravel/prefer-signature-attribute" = "error"
+"laravel/prefer-appends-attribute" = "error"
+"laravel/prefer-collected-by-attribute" = "error"
+"laravel/prefer-connection-attribute" = "error"
+"laravel/prefer-date-format-attribute" = "error"
+"laravel/prefer-fillable-attribute" = "error"
+"laravel/prefer-guarded-attribute" = "error"
+"laravel/prefer-hidden-attribute" = "error"
+"laravel/prefer-table-attribute" = "error"
+"laravel/prefer-touches-attribute" = "error"
+"laravel/prefer-visible-attribute" = "error"
+"laravel/prefer-without-incrementing-attribute" = "error"
+"laravel/prefer-without-timestamps-attribute" = "error"
+"laravel/prefer-collects-attribute" = "error"
+"laravel/prefer-preserve-keys-attribute" = "error"
+"laravel/prefer-error-bag-attribute" = "error"
+"laravel/prefer-stop-on-first-failure-attribute" = "error"
+"laravel/prefer-backoff-attribute" = "error"
+"laravel/prefer-delay-attribute" = "error"
+"laravel/prefer-delete-when-missing-models-attribute" = "error"
+"laravel/prefer-fail-on-timeout-attribute" = "error"
+"laravel/prefer-job-connection-attribute" = "error"
+"laravel/prefer-max-exceptions-attribute" = "error"
+"laravel/prefer-queue-attribute" = "error"
+"laravel/prefer-timeout-attribute" = "error"
+"laravel/prefer-tries-attribute" = "error"
+"laravel/prefer-unique-for-attribute" = "error"
+"control-flow/no-return-assignment" = { skip-commented = true }
+"refactor/rename-function" = { split = "explode", join = "implode", sizeof = "count", chop = "rtrim", doubleval = "floatval", gzputs = "gzwrite", fputs = "fwrite", ini_alter = "ini_set", is_double = "is_float", is_integer = "is_int", is_long = "is_int", is_real = "is_float", is_writeable = "is_writable", key_exists = "array_key_exists", pos = "current", strchr = "strstr", mbstrcut = "mb_strcut", mbstrlen = "mb_strlen", mbstrpos = "mb_strpos", mbstrrpos = "mb_strrpos", mbsubstr = "mb_substr", mysqli_param_count = "mysqli_stmt_param_count", mcrypt_generic_end = "mcrypt_generic_deinit", set_socket_blocking = "stream_set_blocking", ocibindbyname = "oci_bind_by_name", ocicancel = "oci_cancel", ocicolumnisnull = "oci_field_is_null", ocicolumnname = "oci_field_name", ocicolumnprecision = "oci_field_precision", ocicolumnscale = "oci_field_scale", ocicolumnsize = "oci_field_size", ocicolumntype = "oci_field_type", ocicolumntyperaw = "oci_field_type_raw", ocicommit = "oci_commit", ocidefinebyname = "oci_define_by_name", ocierror = "oci_error", ociexecute = "oci_execute", ocifetch = "oci_fetch", ocifetchstatement = "oci_fetch_all", ocifreecursor = "oci_free_statement", ocifreestatement = "oci_free_statement", ociinternaldebug = "oci_internal_debug", ocilogoff = "oci_close", ocilogon = "oci_connect", ocinewcollection = "oci_new_collection", ocinewcursor = "oci_new_cursor", ocinewdescriptor = "oci_new_descriptor", ocinlogon = "oci_new_connect", ocinumcols = "oci_num_fields", ociparse = "oci_parse", ociplogon = "oci_pconnect", ociresult = "oci_result", ocirollback = "oci_rollback", ocirowcount = "oci_num_rows", ociserverversion = "oci_server_version", ocisetprefetch = "oci_set_prefetch", ocistatementtype = "oci_statement_type", jpeg2wbmp = "imagecreatefromjpeg", png2wbmp = "imagecreatefrompng", gmp_random = "gmp_random_bits", read_exif_data = "exif_read_data", image2wbmp = "imagewbmp", mbregex_encoding = "mb_regex_encoding", mbereg = "mb_ereg", mberegi = "mb_eregi", mbereg_replace = "mb_ereg_replace", mberegi_replace = "mb_eregi_replace", mbsplit = "mb_split", mbereg_match = "mb_ereg_match", mbereg_search = "mb_ereg_search", mbereg_search_pos = "mb_ereg_search_pos", mbereg_search_regs = "mb_ereg_search_regs", mbereg_search_init = "mb_ereg_search_init", mbereg_search_getregs = "mb_ereg_search_getregs", mbereg_search_getpos = "mb_ereg_search_getpos", pg_clientencoding = "pg_client_encoding", pg_cmdtuples = "pg_affected_rows", pg_errormessage = "pg_last_error", pg_fieldisnull = "pg_field_is_null", pg_fieldname = "pg_field_name", pg_fieldnum = "pg_field_num", pg_fieldprtlen = "pg_field_prtlen", pg_fieldsize = "pg_field_size", pg_fieldtype = "pg_field_type", pg_freeresult = "pg_free_result", pg_getlastoid = "pg_last_oid", pg_loclose = "pg_lo_close", pg_locreate = "pg_lo_create", pg_loexport = "pg_lo_export", pg_loimport = "pg_lo_import", pg_loopen = "pg_lo_open", pg_loread = "pg_lo_read", pg_loreadall = "pg_lo_read_all", pg_lounlink = "pg_lo_unlink", pg_lowrite = "pg_lo_write", pg_numfields = "pg_num_fields", pg_numrows = "pg_num_rows", pg_result = "pg_fetch_result", pg_setclientencoding = "pg_set_client_encoding" }
+"style/prefer-empty-string-compare" = { identical-or-greater-only = true }
+"refactor/replace-function-with-constant" = { php_sapi_name = "PHP_SAPI", pi = "M_PI" }
+"style/require-statement-padding" = "error"
+"style/prefer-class-constant" = { namespaced-only = true }
+"refactor/remove-function-argument" = { items = [{ function = "ldap_first_attribute", argument-position = 2 }] }
+"style/prefer-short-ternary" = { all-contexts = true }
+"operators/prefer-coalesce" = { null-checks = true }
+"refactor/rename-cast" = { items = [{ from-cast-expr-class = 'PhpParser\Node\Expr\Cast\Double', from-cast-kind = 3, to-cast-kind = 2 }] }
+"refactor/replace-static-with-function" = { items = [{ class = 'Nette\Utils\Strings', method = "startsWith", function = "str_starts_with" }, { class = 'Nette\Utils\Strings', method = "endsWith", function = "str_ends_with" }, { class = 'Nette\Utils\Strings', method = "contains", function = "str_contains" }] }
+"complexity/no-dirname-dir-concat" = "off"
+"complexity/no-negated-instanceof-ternary" = "off"
+"complexity/prefer-explicit-array-comparison" = "off"
+"complexity/prefer-if-statement" = "off"
+"dead-code/no-overridden-assign-before-if" = "off"
+"dead-code/no-useless-override" = "off"
+"laravel/no-default-authorize" = "off"
+"laravel/prefer-collection-is-empty" = "off"
+"laravel/prefer-container-method-call" = "off"
+"laravel/prefer-file-facade-delete" = "off"
+"laravel/prefer-repository-method-call" = "off"
+"php-7.3/prefer-array-key-first-last" = "off"
+"php-7.4/prefer-coalesce-assign-over-if" = "off"
+"php-8.0/no-int-get-headers-format" = "off"
+"php-8.0/no-version-compare-operator-alias" = "off"
+"php-8.0/prefer-nullsafe-over-ternary" = "off"
+"phpunit/add-return-type-from-mock-object" = "off"
+"refactor/replace-function-with-static" = "off"
+"style/require-parent-visibility" = "off"
+"types/add-bool-return-type-from-mixed-returns" = "off"
+"types/add-method-void-return" = "off"
+"types/prefer-explicit-null-instanceof" = "off"
+"complexity/no-redundant-nullsafe" = "off"
+
+[[lint.overrides]]
+files = ["app", "bootstrap/app.php", "config", "database", "routes"]
+rules = { "complexity/no-redundant-nullsafe" = "error" }
+
+[analyse]
+preset = "phpstan/level_7"
+paths = ["app", "bootstrap/app.php", "config", "database", "routes"]
+
+[analyse.rules]
+"control-flow/unhandled-match" = { treat-php-doc-types-as-certain = false }
+"dead-code/boolean-and-always-constant" = { treat-php-doc-types-as-certain = false }
+"dead-code/boolean-not-always-constant" = { treat-php-doc-types-as-certain = false }
+"dead-code/boolean-or-always-constant" = { treat-php-doc-types-as-certain = false }
+"dead-code/do-while-always-constant" = { treat-php-doc-types-as-certain = false }
+"dead-code/elseif-always-constant" = { treat-php-doc-types-as-certain = false }
+"dead-code/if-always-constant" = { treat-php-doc-types-as-certain = false }
+"dead-code/impossible-instanceof" = { treat-php-doc-types-as-certain = false }
+"dead-code/impossible-method-type-check" = { treat-php-doc-types-as-certain = false }
+"dead-code/impossible-static-type-check" = { treat-php-doc-types-as-certain = false }
+"dead-code/impossible-type-check" = { treat-php-doc-types-as-certain = false }
+"dead-code/loose-comparison-always-constant" = { treat-php-doc-types-as-certain = false }
+"dead-code/number-comparison-always-constant" = { treat-php-doc-types-as-certain = false }
+"dead-code/redundant-null-coalesce" = { treat-php-doc-types-as-certain = false }
+"dead-code/strict-comparison-always-constant" = { treat-php-doc-types-as-certain = false }
+"dead-code/ternary-always-constant" = { treat-php-doc-types-as-certain = false }
+"dead-code/while-always-false" = { treat-php-doc-types-as-certain = false }
+"dead-code/while-always-true" = { treat-php-doc-types-as-certain = false }
+"dead-code/xor-always-constant" = { treat-php-doc-types-as-certain = false }
+"statements/invalid-empty" = { treat-php-doc-types-as-certain = false }
+"statements/invalid-isset" = { treat-php-doc-types-as-certain = false }
+"types/redundant-array-values" = { treat-php-doc-types-as-certain = false }
+"types/useless-array-filter" = { treat-php-doc-types-as-certain = false }
