@@ -12,7 +12,7 @@ This starter kit brings updates the base laravel starter kit with opinionated mo
 **What's Included:**
 - **Laravel Latest**: Built with the latest Laravel version (requires PHP 8.4+ and support 8.5)
 - **Essential Packages**: Pre-configured with Laravel Essentials and Laravel Boost
-- **Code Quality**: Integrated Pint, Rector, and PHPStan
+- **Code Quality**: Integrated [Pun](https://punphp.com) for formatting, linting and static analysis
 - **Testing Ready**: Pest testing framework included
 - **IDE Support**: Laravel IDE Helper for better development experience
 
@@ -57,22 +57,18 @@ composer run dev
 - `nunomaduro/essentials` - Essential Laravel packages
 
 ### Development
-- `larastan/larastan` - PHP static analysis
-- `rector/rector` - Code refactoring and upgrades
+- `shipfastlabs/pun` - Formatting, linting and static analysis
 - `barryvdh/laravel-ide-helper` - IDE autocompletion
 - `laravel/boost` - Laravel-focused MCP server
 
 ## 🛠️ Development Tools
 
 ```bash
-# Code formatting with Pint
-./vendor/bin/pint
+# Format, lint and fix with Pun
+./vendor/bin/pun check --fix
 
-# Static analysis with PHPStan/Larastan
-./vendor/bin/phpstan analyse --memory-limit=-1
-
-# Code refactoring with Rector
-./vendor/bin/rector
+# Check formatting, lint and static analysis without changes
+./vendor/bin/pun check
 
 # Run tests
 php artisan test
