@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e56704afdc094ed42b8925b68b3b544d",
+    "content-hash": "196cc57e4dc916fadd4272260779ad3a",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -13484,16 +13484,16 @@
         },
         {
             "name": "shipfastlabs/pun",
-            "version": "v0.4.12",
+            "version": "v0.4.13",
             "source": {
                 "type": "git",
                 "url": "https://github.com/shipfastlabs/pun.git",
-                "reference": "34c2f7fd2fa26bcf92a56aa9c2cf578f4746d6c0"
+                "reference": "45a3f1029499b0774cd872e6d59c32a792d1f033"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/shipfastlabs/pun/zipball/34c2f7fd2fa26bcf92a56aa9c2cf578f4746d6c0",
-                "reference": "34c2f7fd2fa26bcf92a56aa9c2cf578f4746d6c0",
+                "url": "https://api.github.com/repos/shipfastlabs/pun/zipball/45a3f1029499b0774cd872e6d59c32a792d1f033",
+                "reference": "45a3f1029499b0774cd872e6d59c32a792d1f033",
                 "shasum": ""
             },
             "require": {
@@ -13522,10 +13522,10 @@
             ],
             "support": {
                 "issues": "https://github.com/shipfastlabs/pun/issues",
-                "source": "https://github.com/shipfastlabs/pun/tree/v0.4.12"
+                "source": "https://github.com/shipfastlabs/pun/tree/v0.4.13"
             },
-            "time": "2026-12-14T02:57:32+00:00",
-            "published-time": "2026-12-14T03:15:49+00:00"
+            "time": "2026-12-17T23:31:40+00:00",
+            "published-time": "2026-12-17T23:51:02+00:00"
         },
         {
             "name": "staabm/side-effects-detector",

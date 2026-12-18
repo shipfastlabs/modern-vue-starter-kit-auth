@@ -31,7 +31,7 @@
     "pestphp/pest-plugin-browser": "^5.0",
     "pestphp/pest-plugin-laravel": "^5.0",
     "pestphp/pest-plugin-type-coverage": "^5.0",
-    "shipfastlabs/pun": "^0.4.12"
+    "shipfastlabs/pun": "^0.4.13"
   },
   "autoload": {
     "psr-4": {
